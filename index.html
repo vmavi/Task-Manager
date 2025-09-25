@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Project Task Manager</h1>
+            <p class="subtitle">Organize your tasks and track progress</p>
+        </header>
+        
+        <div class="input-section">
+            <div class="input-container">
+                <input type="text" id="task-input" placeholder="Enter a new task...">
+                <button id="add-task-btn">Add Task</button>
+            </div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-header">
+                <span class="progress-title">Progress</span>
+                <span class="progress-percent" id="progress-percent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+        
+        <div class="tasks-section">
+            <h2 class="section-title">Remaining Tasks</h2>
+            <ul class="task-list" id="remaining-tasks">
+                <li class="empty-state">No tasks to do. Add some tasks!</li>
+            </ul>
+            
+            <h2 class="section-title">Completed Tasks</h2>
+            <ul class="task-list" id="completed-tasks">
+                <li class="empty-state">No tasks completed yet.</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
